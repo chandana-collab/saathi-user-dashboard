@@ -2,7 +2,7 @@
     "start":  "2026-10-25",
     "from":  "2026-10-26",
     "to":  "2026-11-26",
-    "refreshed":  "2026-12-03 07:17",
+    "refreshed":  "2026-12-03 07:22",
     "totals":  {
                    "users":  1198,
                    "conversations":  1965,
@@ -854,165 +854,175 @@
     "themes":  [
                    {
                        "name":  "School or classroom improvement",
-                       "count":  368,
-                       "users":  269,
-                       "pct":  45.8,
-                       "mip":  305,
+                       "count":  389,
+                       "users":  287,
+                       "pct":  45.2,
+                       "mip":  317,
                        "subs":  [
                                     {
                                         "name":  "Other school or classroom improvement",
-                                        "count":  242
+                                        "count":  256
                                     },
                                     {
                                         "name":  "Student learning outcomes",
-                                        "count":  126
+                                        "count":  133
                                     }
                                 ],
                        "examples":  [
                                         {
-                                            "text":  "low attendance in my school",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "मेरे स्कूल में शिक्षक की कमी है बच्चों की संख्या ज्यादा है जिसके कारण काफी कठिनाई होती है",
+                                            "text":  "Gramin elaka hai aur abhi haal hi bhi flood aata tha ,garib tabke ke pariwar rahte, shaadi ka season chal raha hai kheti aay ka jariya hai ...in saari baaton ko dhyan me rakh kar sujhaw dijiye",
                                             "lang":  "Hindi",
                                             "type":  "MIP"
                                         },
                                         {
-                                            "text":  "Make a time table for my school",
+                                            "text":  "Bachhe school bahut kam aa rahe hai,unki upsthiti sudharne ke liye kya karu",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "Chhote bacche ko hasil ka Jor kaise sikhaenge",
+                                            "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "शिक्षक पढ़ाना नहीं चाहते हैँ",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "बच्चों की अनियमित उपस्थिति बूनियादी गणित और भाषा में कमजोरी बहु-कक्षा शिक्षण यानी एक साथ कई कक्षाओं को संभालना पाठ योजना बनाना",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "Parents are not aware about children education",
+                                            "lang":  "English",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "There are different level of learning in students, how to teach",
                                             "lang":  "English",
                                             "type":  "Knowledge"
                                         },
                                         {
-                                            "text":  "Aadharbhut saranchna",
+                                            "text":  "Social science ko pathane ka isi way",
+                                            "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "बच्चे रेगुलर नहीं होने के चलते वह रेगुलर पढ़ाई नहीं कर पाते हैं समझ नहीं पाते हैं सबसे ये समस्या यही है हमारे साथ",
                                             "lang":  "Hindi",
                                             "type":  "MIP"
                                         },
                                         {
-                                            "text":  "Merea posting school mea teacher ki kami hai",
+                                            "text":  "Lack of teacher",
                                             "lang":  "Hindi",
                                             "type":  "MIP"
                                         },
                                         {
-                                            "text":  "मुझे अपने स्कूल में बच्चों का अटेंडेंस का सुधार करना है",
+                                            "text":  "Filial upasthiti",
                                             "lang":  "Hindi",
-                                            "type":  "MIP"
+                                            "type":  "Knowledge"
                                         },
                                         {
-                                            "text":  "ಶಾಲೆಯಲ್ಲಿ ಕುಡಿಯುವ ನೀರಿನ ವ್ಯವಸ್ಥೆ ಇಲ್ಲ",
-                                            "lang":  "Other",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "THere is drinking water problem in the school",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "there is drinking water proiblem in the school",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "There is electricity problem in the school",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "there is no library set u in the school",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "there is no proper toilet facility",
-                                            "lang":  "English",
+                                            "text":  "We face less presentation of students",
+                                            "lang":  "Hindi",
                                             "type":  "MIP"
                                         }
                                     ]
                    },
                    {
                        "name":  "Teaching tips or learning resources",
-                       "count":  160,
-                       "users":  117,
+                       "count":  171,
+                       "users":  126,
                        "pct":  19.9,
-                       "mip":  65,
+                       "mip":  66,
                        "subs":  [
 
                                 ],
                        "examples":  [
                                         {
-                                            "text":  "Tell me what is ECCE and what is being told in Nipun Bharat",
+                                            "text":  "मशाल बैटरी टेस्ट कब से शुरू हो रहा है",
+                                            "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "oh just how we can use AI in a teaching classes to make the classroom more enhancing and good",
                                             "lang":  "English",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "Apne sikshan kary me ai ka upyog kaise kare",
+                                            "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "suggest me mcq 20 questions on the topic sabse tej kaun?",
+                                            "lang":  "English",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "पाठ सामग्री तैयार करें",
+                                            "lang":  "Hindi",
                                             "type":  "MIP"
                                         },
                                         {
-                                            "text":  "what is the latest news updates on CBSE?",
+                                            "text":  "create proper coloured flowchart of water cycle and table",
                                             "lang":  "English",
                                             "type":  "Knowledge"
                                         },
                                         {
-                                            "text":  "What is the latest updates from the SSLC board? karnataka",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "What is FLN?",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "i wan to teach photosynthesis to my class 5 students",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "create a poster to help me teach this.",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "what are the latest updates on education from UNESCO?",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "How has the implementation of NEP 2020 progressed in 2026?",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "How unesco is supporting the edcation",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "Creat ppt for class 8",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "What are tje latest updates from Kerala State education board?",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "Shiksha ko behar bnane ke liye kuch tips bheje",
+                                            "text":  "मेरे क्लास 3 और 6 के बच्चे का असेसमेंट होने वाले है ncert के द्वारा इसी दिसंबर महीने में उसमें किस टाइप के प्रश्न आने वाले है",
                                             "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "I want to teach prime numbers to class 6 suggest some puzzles to be filled with prime number to get multiplication written on the side",
+                                            "lang":  "English",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "Samvidhan divas me kya kre school me",
+                                            "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "what is fln?",
+                                            "lang":  "Other",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "Government schemes",
+                                            "lang":  "English",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "Tell me what is ECCE and what is being told in Nipun Bharat",
+                                            "lang":  "English",
                                             "type":  "MIP"
                                         }
                                     ]
                    },
                    {
                        "name":  "Subject knowledge question",
-                       "count":  76,
-                       "users":  55,
-                       "pct":  9.5,
+                       "count":  78,
+                       "users":  57,
+                       "pct":  9.1,
                        "mip":  20,
                        "subs":  [
 
                                 ],
                        "examples":  [
+                                        {
+                                            "text":  "Pai का मान 22/7 कैसे होता है प्रूफ करें",
+                                            "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "Please assist m with some details of ch 6 science chp 5",
+                                            "lang":  "English",
+                                            "type":  "Knowledge"
+                                        },
                                         {
                                             "text":  "तीसरा क्लास का बुक का क्वेश्चन आंसर",
                                             "lang":  "Hindi",
@@ -1062,29 +1072,59 @@
                                             "text":  "सामाजिक विज्ञान विषय में कजैसे जल चक्र विषय को किस प्रकार से उपयोगी तरीके से और आसान भाषा समझ सकता है",
                                             "lang":  "Hindi",
                                             "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "पाठ्यक्रम विवरण",
-                                            "lang":  "Hindi",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "Computer science syllabus",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
                                         }
                                     ]
                    },
                    {
                        "name":  "Classroom management",
-                       "count":  62,
-                       "users":  58,
-                       "pct":  7.7,
-                       "mip":  47,
+                       "count":  70,
+                       "users":  62,
+                       "pct":  8.1,
+                       "mip":  55,
                        "subs":  [
 
                                 ],
                        "examples":  [
+                                        {
+                                            "text":  "I have all three class 6 to 8 in one room. How can I teach one subject to all three classes at one period?",
+                                            "lang":  "English",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "Bachhe ko hum kaise deal kre ki bachche mere baaton ko smjhe",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "Group me bahut bachche hone ke karan mujhe class lene me bahut dikkat hoti h , bachche bde shararti h",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "I have quite a important worry to solve about the children creating noise in my classroom. How to manage it better?",
+                                            "lang":  "English",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "कच्छा में मैं विज्ञान पढ़ा रहा हूँ लेकिन कुछ छात्र सक्रिय नहीं हैं।",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "बच्चों को कच्छा में कैसे सक्रिए रखे।",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "in class 7 there are group of boys who are mischievous how to handle them",
+                                            "lang":  "English",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "Sararti bacheon ko kaise samjhyen",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
                                         {
                                             "text":  "Children do not pay attention in class and talk during class.",
                                             "lang":  "English",
@@ -1096,67 +1136,72 @@
                                             "type":  "Knowledge"
                                         },
                                         {
-                                            "text":  "Multiclassroom",
-                                            "lang":  "Hindi",
-                                            "type":  "MIP"
-                                        },
-                                        {
                                             "text":  "Mukticlassroom",
                                             "lang":  "Hindi",
                                             "type":  "MIP"
                                         },
                                         {
-                                            "text":  "मल्टीपल क्लास के कारण शिक्षण कार्य में परेशानी का आना।",
+                                            "text":  "Multiclassroom",
                                             "lang":  "Hindi",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "Mere school k clss 5 me ek bchchi h jisko kitna v smjha le o na hi class work krti h na home work btaiaye kya kre",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "जैसे कि आजकल के विद्यार्थी यानी जेनरेशन हम कर सकते हैं तो उनमें साफ सफाई को लेकर थोड़ी सी हिच किछहट चाहत है खासकर जब वह विद्यालय आते हैं तो वह अपने बेंच के नीचे किसी भी प्रकार के कागज को उठाना नहीं चाहते hai To hme ki...",
-                                            "lang":  "Hindi",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "बच्चे स्कूल से भाग जाते हैं बोलने के बाद पढ़ाई पर ध्यान नहीं देते बहुत कोशिश करने के बाद ही कैसे रोका जाए",
-                                            "lang":  "Hindi",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "छेड़छाड़ की समस्या",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "कक्षा में लैंगिक संवेदनशील व्यवहार की समझ के लिए शिक्षक को क्या क्या करना चाहिए",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "कक्षा में सक्रिय भागीदारी मे समस्या है",
-                                            "lang":  "Hindi",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "Class me topic sikhane time agar students ko khud se group me activity krke sikhne den to iss tarah se topic complete hone me bahut jada samay lagta hai or time se syllabus complete krna mushkil hota hai Iska samadhan...",
-                                            "lang":  "English",
                                             "type":  "MIP"
                                         }
                                     ]
                    },
                    {
                        "name":  "PBL queries (not lesson plans)",
-                       "count":  58,
-                       "users":  46,
-                       "pct":  7.2,
-                       "mip":  27,
+                       "count":  68,
+                       "users":  54,
+                       "pct":  7.9,
+                       "mip":  32,
                        "subs":  [
 
                                 ],
                        "examples":  [
+                                        {
+                                            "text":  "मुझे प्रमेय संख्याओं से प्रोजेक्ट तैयार कर बताएं",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "हमको पीवीआर 4.7 करवाना है क्लास सिक्स्थ साइंस वालों के लिए होता है कौन-कौन सा हम कैसे करवाएंगे बताइए",
+                                            "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "Class 6 PBL ताप और उसका मापन",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "muje class VI ke bachhon ko taap evm uska mapan sikhana hei to aap kya muje uske liye ek project bana ke de sakte hei",
+                                            "lang":  "English",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "Project bananeme bachhe intrest nhi le rahe hai",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "November month PBL for class 8",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "Can you make a project on work power and energy",
+                                            "lang":  "English",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "Mai bachho ko math ka project kaise batau",
+                                            "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "प्रोजेक्ट बेस्ड लर्निंग में इस बार 6,7,8 में क्या प्रोजेक्ट है",
+                                            "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
                                         {
                                             "text":  "PBL classes ko prabhavshali kese banou",
                                             "lang":  "English",
@@ -1171,71 +1216,31 @@
                                             "text":  "Help in PBL mip",
                                             "lang":  "Hindi",
                                             "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "Sometimes we have less time",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "Are you helping about pbl",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "I have a PBL challenge",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "Pbl 4.7 की मदद चाहिए",
-                                            "lang":  "Hindi",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "PBL project bnane me real vastuo se",
-                                            "lang":  "Hindi",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "PBL ko hकैसे संचालित किया जा सकता",
-                                            "lang":  "Hindi",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "परियोजनाओं का मूल्यांकन",
-                                            "lang":  "Hindi",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "Pariyojna karya ka nirdharan Kaise kiya jaye",
-                                            "lang":  "Hindi",
-                                            "type":  "Knowledge"
-                                        },
-                                        {
-                                            "text":  "Mujhe project banae m madad kero",
-                                            "lang":  "Hindi",
-                                            "type":  "Knowledge"
                                         }
                                     ]
                    },
                    {
                        "name":  "Teacher\u0027s own needs",
-                       "count":  47,
-                       "users":  34,
-                       "pct":  5.9,
-                       "mip":  21,
+                       "count":  48,
+                       "users":  35,
+                       "pct":  5.6,
+                       "mip":  22,
                        "subs":  [
 
                                 ],
                        "examples":  [
                                         {
-                                            "text":  "Class 1-5 me niyukti July 2006 se hai shuru se hi mai class6-8 me padhata hu 8years ke bad class 6-8 me permotion karna tha abhi tak nahi hua hai Reply in english",
+                                            "text":  "Diksha app me problem hoti hai",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "Class 1-5 me niyukti July 2006 se hai shuru se hi mai class6-8 me padhata hu 8years ke bad class 6-8 me permotion karna tha abhi tak nahi hua hai",
                                             "lang":  "English",
                                             "type":  "Knowledge"
                                         },
                                         {
-                                            "text":  "Class 1-5 me niyukti July 2006 se hai shuru se hi mai class6-8 me padhata hu 8years ke bad class 6-8 me permotion karna tha abhi tak nahi hua hai",
+                                            "text":  "Class 1-5 me niyukti July 2006 se hai shuru se hi mai class6-8 me padhata hu 8years ke bad class 6-8 me permotion karna tha abhi tak nahi hua hai Reply in english",
                                             "lang":  "English",
                                             "type":  "Knowledge"
                                         },
@@ -1283,31 +1288,46 @@
                                             "text":  "Give me full notes of ugc net paper 1 research aptitude in very easy and lucid language",
                                             "lang":  "English",
                                             "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "Can a school teacher prepare for bssc cgl and assistant professor at the same time",
-                                            "lang":  "English",
-                                            "type":  "MIP"
                                         }
                                     ]
                    },
                    {
                        "name":  "Lesson plan",
-                       "count":  32,
-                       "users":  27,
-                       "pct":  4,
-                       "mip":  10,
+                       "count":  36,
+                       "users":  29,
+                       "pct":  4.2,
+                       "mip":  12,
                        "subs":  [
                                     {
                                         "name":  "General lesson plan",
-                                        "count":  30
+                                        "count":  33
                                     },
                                     {
                                         "name":  "PBL lesson plan",
-                                        "count":  2
+                                        "count":  3
                                     }
                                 ],
                        "examples":  [
+                                        {
+                                            "text":  "I need information on how to plan and implement the Grade 8 mathematics PBL project “Mera Apna Bank”. create a lesson plan for thiss",
+                                            "lang":  "English",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "बिहार बोर्ड कक्षा 4थी विषय हिंदी पाठ 4थी के लिए 4 घंटियों में पूरा होने वाला पाठ टीका बनाए",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "शिक्षण योजना",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "Create a lesson plan for maths, class 2 chapter 5, 45 min, simple to explain.",
+                                            "lang":  "English",
+                                            "type":  "Knowledge"
+                                        },
                                         {
                                             "text":  "Create a lesson plan for Ch-13 class 5 water for a week",
                                             "lang":  "English",
@@ -1347,35 +1367,15 @@
                                             "text":  "बिहार सिलेबस के बिहार सरकार के सिलेबस योग का बताना है वर्ग तीसरा का कैसे-कैसे बच्चों को पढ़ना है",
                                             "lang":  "Hindi",
                                             "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "One class ke english chapter 2 ke liye lession plan prepare kar sakate hai",
-                                            "lang":  "Hindi",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "Bihar board class 5 hindi any chapt",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "Can u make lession plan",
-                                            "lang":  "English",
-                                            "type":  "MIP"
-                                        },
-                                        {
-                                            "text":  "Class 8 math lesson 11",
-                                            "lang":  "English",
-                                            "type":  "Knowledge"
                                         }
                                     ]
                    }
                ],
     "categorySummary":  {
-                            "questions":  803,
-                            "users":  513,
-                            "notQuestion":  370,
-                            "uncategorised":  89
+                            "questions":  860,
+                            "users":  548,
+                            "notQuestion":  396,
+                            "uncategorised":  0
                         },
     "knowledgeVsMip":  {
                            "mip":  355,
@@ -1390,7 +1390,7 @@
                                       "School heads are the most plan-driven users: 24 of 155 school heads (15.5%) got an improvement plan, against 64 of 743 teachers (8.6%).",
                                       "Saathi reached users in 37 of Bihar\u0027s 38 districts.",
                                       "70.8% of users chose Hindi, and 10.7% of messages in Hindi are voice, compared with 4.1% in English.",
-                                      "The most common real ask is school or classroom improvement: 368 of 803 education questions (45.8%).",
+                                      "The most common real ask is school or classroom improvement: 389 of 860 education questions (45.2%).",
                                       "In a typical conversation, the first answer comes within 1 minute of asking.",
                                       "163 users have come back after a gap of an hour or more. On their first return, 24 started a new conversation and 14 asked their first question."
                                   ],
