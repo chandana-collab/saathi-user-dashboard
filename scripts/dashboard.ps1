@@ -221,7 +221,7 @@ foreach ($s in ($rows | Group-Object sid)) {
 if ($env:SAATHI_OQ) { $oq | Export-Csv -NoTypeInformation -Encoding utf8 $env:SAATHI_OQ }
 $catCsv = (Join-Path $osRoot 'data\saathi\query-categories.csv'); $catOf = @{}
 if (Test-Path $catCsv) { Import-Csv $catCsv | ForEach-Object { $catOf[$_.key] = $_.code } }
-$catDefs = [ordered]@{ '1'='School or classroom improvement'; '4'='Lesson plan'; '5'='PBL queries (not lesson plans)'; '3'='Teaching tips or learning resources'; '6'='Classroom management'; '7'='Subject knowledge question'; '8'="Teacher's own needs" }
+$catDefs = [ordered]@{ '1'='School or classroom improvement'; '4'='Lesson plan'; '5'='PBL queries (not lesson plans)'; '3'='Teaching tips or learning resources'; '6'='Classroom management'; '7'='Subject knowledge question'; '8'="Teacher's own needs"; '10'='Others' }
 $subDefs = @{ '1'='Other school or classroom improvement'; '1b'='Student learning outcomes'; '4a'='PBL lesson plan'; '4b'='General lesson plan' }
 # Definitions (Chandana, 17 Nov): 3 includes teaching/classroom instruction tips and education-related general knowledge; any message naming PBL goes to 5, or 4a if it asks for a lesson plan.
 # Replies that the review found to state a new or the real challenge (any code other than D = detail) are counted too.

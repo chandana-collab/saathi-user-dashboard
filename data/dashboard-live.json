@@ -2,7 +2,7 @@
     "start":  "2026-10-25",
     "from":  "2026-10-26",
     "to":  "2026-12-07",
-    "refreshed":  "2026-12-09 12:33",
+    "refreshed":  "2026-12-09 12:38",
     "totals":  {
                    "users":  1495,
                    "conversations":  2503,
@@ -970,10 +970,10 @@
     "themes":  [
                    {
                        "name":  "School or classroom improvement",
-                       "count":  505,
-                       "users":  376,
-                       "pct":  44.8,
-                       "mip":  401,
+                       "count":  504,
+                       "users":  375,
+                       "pct":  44.7,
+                       "mip":  400,
                        "subs":  [
                                     {
                                         "name":  "Other school or classroom improvement",
@@ -981,7 +981,7 @@
                                     },
                                     {
                                         "name":  "Student learning outcomes",
-                                        "count":  190
+                                        "count":  189
                                     }
                                 ],
                        "examples":  [
@@ -1049,9 +1049,9 @@
                    },
                    {
                        "name":  "Teaching tips or learning resources",
-                       "count":  223,
-                       "users":  168,
-                       "pct":  19.8,
+                       "count":  222,
+                       "users":  167,
+                       "pct":  19.7,
                        "mip":  88,
                        "subs":  [
 
@@ -1337,14 +1337,14 @@
                    },
                    {
                        "name":  "Lesson plan",
-                       "count":  67,
-                       "users":  56,
-                       "pct":  6,
-                       "mip":  25,
+                       "count":  66,
+                       "users":  55,
+                       "pct":  5.9,
+                       "mip":  24,
                        "subs":  [
                                     {
                                         "name":  "General lesson plan",
-                                        "count":  64
+                                        "count":  63
                                     },
                                     {
                                         "name":  "PBL lesson plan",
@@ -1485,12 +1485,49 @@
                                             "type":  "MIP"
                                         }
                                     ]
+                   },
+                   {
+                       "name":  "Others",
+                       "count":  5,
+                       "users":  5,
+                       "pct":  0.4,
+                       "mip":  3,
+                       "subs":  [
+
+                                ],
+                       "examples":  [
+                                        {
+                                            "text":  "Important work in school",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "जाति एवं सुधार",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "Pnachhe ko kaise padhaye",
+                                            "lang":  "Hindi",
+                                            "type":  "MIP"
+                                        },
+                                        {
+                                            "text":  "मैं बच्चों के साथ खेलना चाहता हूं",
+                                            "lang":  "Hindi",
+                                            "type":  "Knowledge"
+                                        },
+                                        {
+                                            "text":  "mip 4.7 diksha",
+                                            "lang":  "English",
+                                            "type":  "Knowledge"
+                                        }
+                                    ]
                    }
                ],
     "categorySummary":  {
-                            "questions":  1126,
-                            "users":  736,
-                            "notQuestion":  453,
+                            "questions":  1128,
+                            "users":  737,
+                            "notQuestion":  451,
                             "uncategorised":  0
                         },
     "knowledgeVsMip":  {
@@ -1506,7 +1543,7 @@
                                       "School heads are the most plan-driven users: 30 of 182 school heads (16.5%) got an improvement plan, against 77 of 955 teachers (8.1%).",
                                       "Saathi reached users in 37 of Bihar\u0027s 38 districts.",
                                       "72.3% of users chose Hindi, and 11.7% of messages in Hindi are voice, compared with 3.7% in English.",
-                                      "The most common real ask is school or classroom improvement: 505 of 1126 education questions (44.8%).",
+                                      "The most common real ask is school or classroom improvement: 504 of 1128 education questions (44.7%).",
                                       "In a typical conversation, the first answer comes within 1 minute of asking.",
                                       "181 users have come back after a gap of an hour or more. On their first return, 37 started a new conversation and 16 asked their first question."
                                   ],
